@@ -20,10 +20,6 @@ This folder contains our baseline algorithm implementation, published research p
 
 | Patent Title|
 | :---  |
-|P. V. R. Murthy, R. Kumar, C. Gokul, W. Chandra, S. Prasanna Kumar,,D. V. N. S. Kiran
-Method to Enhance Reconstruction of FMCW SPARSE SAR Image Indian Patent Application
-No. 202441081194, published.|
-|P. V. R. Murthy, R. Kumar, C. Gokul and W. ChandraA Radar Imaging system for generating
-a reconstructed image from partial scanning data Indian Patent Application No.
-202541010722, published. |
+|P. V. R. Murthy, R. Kumar, C. Gokul, W. Chandra, S. Prasanna Kumar,,D. V. N. S. Kiran Method to Enhance Reconstruction of FMCW SPARSE SAR Image Indian Patent Application No. 202441081194, published.|
+|P. V. R. Murthy, R. Kumar, C. Gokul and W. ChandraA Radar Imaging system for generating a reconstructed image from partial scanning data Indian Patent Application No. 202541010722, published. |
 
