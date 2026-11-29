@@ -3,8 +3,9 @@ For Radar Challenge 2027 in Radar Conference 2027
 
 ## Prior Experience
 
-Our team's foundational work—including baseline algorithm implementations, published research papers, and patents—is located in [`Prior Experience`](./Prior%20Experience).
+Our baseline algorithm code, research publications, and patent filings are documented in the [`Prior-Experience`](./Prior-Experience) folder:
 
-- **Algorithm Code:** Baseline implementations and signal-processing scripts developed in our prior radar and Synthetic Aperture Radar (SAR) work.
-- **Research Papers:** Peer-reviewed publications and technical manuscripts detailing the theoretical background, methodology, and validation results behind our approach.
+- **Algorithm Code:** Baseline implementations and signal-processing scripts from our previous radar/SAR work.
+- **Research Papers:** Complete list of paper titles, authors, and publication venues.
+- **Patent Applications:** Filed and published patent application numbers related to our methodology.
 - **Patents:** Patent filings covering novel radar architectures, algorithms, or processing techniques relevant to this challenge.
