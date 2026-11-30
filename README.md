@@ -1,9 +1,9 @@
 # Radar-Challenge-2027-SAR-Innovators
 For Radar Challenge 2027 in Radar Conference 2027
 
-## Prior Experience
+## Prior Work
 
-Our baseline algorithm code, research publications, and patent filings are documented in the [`Prior-Experience`](./Prior-Experience) folder:
+Our baseline algorithm code, research publications, and patent filings are documented in the [`Prior-Experience`](./Prior-Work) folder:
 
 - **Algorithm Code:** Baseline implementations and signal-processing scripts from our previous radar/SAR work.
 - **Research Papers:** Complete list of paper titles, authors, and publication venues.
