@@ -33,4 +33,5 @@ RECONSTRUCTION," 2026 IEEE Space, Aerospace and Defence Conference (SPACE), Bang
 
 BEST PAPER AWARD IN MORS I Session in IEEE SPACE 2025 for the paper titled "SPARSITY-BASED INTERPOLATION FOR MM-WAVE IMAGE
 RECONSTRUCTION", the image is attached. 
-<img width="527" height="762" alt="image" src="https://github.com/user-attachments/assets/5b5b9c6b-5a9a-45d6-9cd3-1142bdbd4100" />
+
+<img width="527" height="662" alt="image" src="https://github.com/user-attachments/assets/5b5b9c6b-5a9a-45d6-9cd3-1142bdbd4100" />
