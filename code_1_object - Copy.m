@@ -1,4 +1,5 @@
 %Prasanna Kumar
+%WSI
 % Constants
 c = physconst('LightSpeed'); % Speed of light
 
@@ -23,7 +24,7 @@ Nd = 101; % Number of range bins
 Nr = 101; % Number of Doppler bins
 
 grid_size = Nd; % Total grid size
-
+%SYNRF
 t = linspace(0, Nd * Tchirp, grid_size);
 step_sizex = 0.4; % Step size along X-axis
 step_sizey = 0.1; % Step size along Y-axis
@@ -35,7 +36,7 @@ scanning_areas = cell(1, 2);
 for i = 1:2
     scanning_areas{i} = zeros(grid_size, grid_size);
 end
-
+%SYNRF
 % Create four objects
 object1_shape = [20, 20]; % Object 1 shape (width, height)
 object2_shape = [20, 20]; % Object 2 shape (width, height)
@@ -83,7 +84,7 @@ for j = 1:2
     else
         disp('Object 3 exceeds scanning area boundary.');
     end
-
+%SYNRF
     % Object 4
     if object4_posx + object4_shape(1) - 1 <= grid_size && ...
        object4_posy + object4_shape(2) - 1 <= grid_size && ...
@@ -94,7 +95,7 @@ for j = 1:2
         disp('Object 4 exceeds scanning area boundary.');
     end
 end
-
+%wsi
 % Plot scanning areas
 figure;
 for i = 1:2
@@ -114,7 +115,7 @@ combined_objects = zeros(grid_size, grid_size);
 for i = 1:2
     combined_objects = combined_objects + scanning_areas{i};
 end
-
+%Murthy
 % Normalize combined object shapes
 combined_objects = combined_objects / max(combined_objects(:));
 
@@ -129,7 +130,7 @@ colorbar;
 
 % Initialize final images for reconstruction
 final_images = zeros(2, grid_size, grid_size);
-
+%wsi
 % Reconstruction for each scanning area
 for k = 1:2
     Mix = zeros(grid_size, grid_size);
@@ -149,7 +150,7 @@ for k = 1:2
     S = fft2(Mix);
     final_images(k, :, :) = abs(ifft2(S ./ fft2(exp(1j * 2 * pi * fc * t))));
 end
-
+%Murthy
 % Normalize final images
 final_images = final_images / max(final_images(:));
 
@@ -171,7 +172,7 @@ combined_image = squeeze(combined_image);
 
 % Normalize combined image
 combined_image = combined_image / max(combined_image(:));
-
+%SYNRF
 % Display combined image
 figure;
 set(gcf, 'Color', 'w'); % Set figure background color to white
@@ -180,7 +181,7 @@ title('Combined Reconstructed Image');
 xlabel('X-axis');
 ylabel('Y-axis');
 colorbar;
-
+%wsi
 % Display combined object shapes and reconstructed image
 figure;
 subplot(1, 2, 1);
@@ -190,7 +191,7 @@ title('Combined Object Shapes');
 xlabel('X-axis');
 ylabel('Y-axis');
 colorbar;
-
+%SYNRF
 subplot(1, 2, 2);
 set(gcf, 'Color', 'w'); % Set figure background color to white
 imagesc(combined_image);
