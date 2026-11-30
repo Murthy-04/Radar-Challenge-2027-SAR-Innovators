@@ -1,4 +1,4 @@
-# Prior Experience — Radar Challenge 2027
+# Prior Work — Radar Challenge 2027
 
 This folder contains our baseline algorithm implementation, published research papers, and patent applications supporting our submission.
 
