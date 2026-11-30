@@ -8,6 +8,10 @@ This folder contains our baseline algorithm implementation, published research p
 | :--- | :--- |
 | [`code_1_object-Copy.m`](./code_1_object-Copy.m) | Core signal-processing / SAR baseline implementation |
 
+For the code which we have used, These are the results
+<img width="1592" height="747" alt="image" src="https://github.com/user-attachments/assets/6d8a9ece-c4ce-4d70-b8df-cd06942bdff7" />
+Based on the object reflectivity, the images are reconstructed. 
+
 ## Research Papers
 
 
@@ -22,5 +26,6 @@ This folder contains our baseline algorithm implementation, published research p
 | :---  |
 |P. V. R. Murthy, R. Kumar, C. Gokul, W. Chandra, S. Prasanna Kumar,,D. V. N. S. Kiran Method to Enhance Reconstruction of FMCW SPARSE SAR Image Indian Patent Application No. 202441081194, published.|
 |P. V. R. Murthy, R. Kumar, C. Gokul and W. ChandraA Radar Imaging system for generating a reconstructed image from partial scanning data Indian Patent Application No. 202541010722, published. |
-<img width="707" height="742" alt="Screenshot 2026-11-30 115904" src="https://github.com/user-attachments/assets/ee81147f-08f5-467f-9a7f-505f132a0ad9" />
+
+
 
