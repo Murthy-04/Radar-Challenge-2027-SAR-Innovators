@@ -3,7 +3,7 @@ For Radar Challenge 2027 in Radar Conference 2027
 
 ## Prior Work
 
-Our baseline algorithm code, research publications, and patent filings are documented in the [`Prior-Experience`](./Prior-Work) folder:
+Our baseline algorithm code, research publications, and patent filings are documented in the [`Prior-Work`](./Prior-Work) folder:
 
 - **Algorithm Code:** Baseline implementations and signal-processing scripts from our previous radar/SAR work.
 - **Research Papers:** Complete list of paper titles, authors, and publication venues.
